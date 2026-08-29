@@ -1,4 +1,4 @@
-# FCSC 2025 Shor
+# FCSC 2026 Shor
 
 Après des années de rêve, c’est enfin arrivé : on a mis la main sur un ordinateur quantique de compétition. Entre deux essais pour plier l’espace-temps (et miner du Bitcoin quantique), on s’est dit que casser du RSA serait plus rigolo.
 
